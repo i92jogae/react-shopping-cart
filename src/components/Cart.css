@@ -1,0 +1,82 @@
+.cart {
+  background-image: repeating-linear-gradient(45deg, rgb(27, 27, 27) 0px, rgb(27, 27, 27) 97px,rgb(24, 24, 24) 97px, rgb(24, 24, 24) 194px,rgb(20, 20, 20) 194px, rgb(20, 20, 20) 291px);  position: fixed;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.2);
+  right: 0;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  /* Estado oculto */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition: opacity 0.3s ease-in-out,
+              transform 0.3s ease-in-out,
+              visibility 0.3s ease-in-out;
+}
+
+.cart-button ~ input:checked ~ .cart {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.cart-container {
+  padding: 32px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.cart img {
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  width: 100%;
+}
+
+.cart li {
+  border-bottom: 1px solid #444;
+  padding-bottom: 16px;
+}
+
+.cart li:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.cart footer {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart footer button {
+  padding: 8px;
+}
+
+.clear-cart-button {
+  padding: 16px;
+  border-top: 1px solid #444;
+}
+
+.cart-button {
+  align-items: center;
+  background: #09f;
+  border-radius: 9999px;
+  cursor: pointer;
+  display: flex;
+  height: 32px;
+  justify-content: center;
+  padding: 4px;
+  position: fixed;
+  right: 8px;
+  top: 8px;
+  transition: all 0.3s ease;
+  width: 32px;
+  z-index: 9999;
+}
+
+.cart-button:hover {
+  scale: 1.1;
+}
