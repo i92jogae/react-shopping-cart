@@ -1,4 +1,5 @@
 import { Filters } from "./Filters";
+import './Header.css';
 
 export function Header () {
   return (
