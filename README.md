@@ -67,7 +67,7 @@ npm run build
 
 ## 📱 Demo en vivo
 
-[Ver demo →](https://tu-deploy-url.vercel.app)
+[Ver demo →](https://reactshoppingcart1.netlify.app/)
 
 ## 📝 Aprendizajes
 
@@ -79,4 +79,4 @@ Proyecto desarrollado como parte del aprendizaje continuo en React, enfocado en:
 
 ---
 
-**Desarrollado por Enrique Jordano** | [LinkedIn](https://linkedin.com/in/tu-perfil) | [Portfolio](https://tu-portfolio.com)
+**Desarrollado por Enrique Jordano** 
