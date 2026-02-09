@@ -3,10 +3,10 @@ import { ClearCartIcon, RemoveFromCartIcon, CartIcon } from './Icons.jsx'
 import './Cart.css'
 import { useCart } from '../hooks/useCart.js'
 
-function CartItem({ image, title, price, quantity, addToCart}) {
+function CartItem({ images, description, title, price, quantity, addToCart}) {
   return (
     <li>
-      <img src={image} alt="Mochila" />
+      <img src={images[0]} alt={description} />
       <div>
         {title} - <strong>${price}</strong>
       </div>

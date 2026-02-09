@@ -5,7 +5,7 @@ import { Footer } from './components/Footer'
 import { useFilters } from './hooks/useFilters'
 import { Cart } from './components/Cart'
 import { CartProvider } from './context/cart'
-const URL_FAKEAPI_SHOPPING_CART = 'https://fakestoreapi.com/products'
+const URL_FAKEAPI_SHOPPING_CART = 'https://dummyjson.com/products?limit=95'
 
 function App() {
   const [products, setProducts] = useState([])
@@ -16,7 +16,7 @@ function App() {
       .then(response => response.json())
       .then(data => {
         console.log(data)
-        setProducts(data)})
+        setProducts(data.products)})
   }, [])
 
   const filteredProducts = filterProducts(products)
